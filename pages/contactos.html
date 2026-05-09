@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../CSS/styles.css">
+  <title>Document</title>
+</head>
+
+<body>
+
+  <header>
+  <img src="../img/Logo con nombre.png" alt="logo">
+    <nav class="header-nav">
+      <ul>
+        <li>
+          <a href="../index.html">Inicio</a></li>
+        <li><a href="./contactos.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <h1 class="titulo-contacto text-secondary">Contactanos</h1>
+    <form class="form-contacto" action="https://formspree.io/f/xdapjljl" method="post">
+      <div class="grupo-input">
+        <label for="email"> Ingresa tu email: </label>
+        <input id="email" type="email" name="email" />
+      </div>
+
+      <div class="grupo-input">
+        <label for="mensaje"> Tu mensaje: </label>
+        <textarea name="mensaje" id="mensaje"></textarea>
+      </div>
+      <!--los campos de tu formulario van aqui-->
+      <div class="grupo-input-btn">
+
+        <button class="btn bg-secondary text-dark" type="submit">Enviar </button>
+
+      </div>
+    </form>
+  </main>
+
+  
+  <footer>
+    <p> <span class="copyr"> © </span> Sitio realizado por Nora Heusdens para Talento Tech</p>
+    <nav>
+      <ul class="footer-list">
+        <li><img src="../img/whatsapp.png" alt="logo de whatsapp" /></li>
+        <li><img src="../img/instagram.png" alt="logo de instagram" /></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+
+</html>
